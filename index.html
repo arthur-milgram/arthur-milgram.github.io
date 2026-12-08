@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arthur Milgram · Coach</title>
+<meta name="description" content="Cercles en ligne, appel découverte et ressources d'Arthur Milgram, coach en souveraineté intérieure et intelligence émotionnelle.">
+<meta property="og:title" content="Arthur Milgram · Coach">
+<meta property="og:description" content="Cercles en ligne, appel découverte et ressources.">
+<meta property="og:image" content="arthur.jpg">
+<meta name="theme-color" content="#FFFBF5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500;1,6..96,600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--or:#B07A2E;--or-f:#9A6520;--brun:#3B2A1A;--doux:#7A6A58;--ligne:#E9DFD0;--teinte:#F7EFE3;--creme:#FFFBF5;--bleu:#22336B}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;background:var(--creme);font-family:Montserrat,system-ui,sans-serif;color:var(--brun);display:flex;justify-content:center;padding:44px 20px calc(36px + env(safe-area-inset-bottom))}
+main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
+.photo{width:112px;height:112px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--creme),0 0 0 5px var(--or),0 10px 30px rgba(59,42,26,.18)}
+h1{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:600;font-size:34px;margin-top:18px;letter-spacing:-.2px}
+.role{font-weight:600;font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--or-f);margin-top:8px;text-align:center;line-height:1.6}
+.promesse{font-size:15px;line-height:1.5;color:var(--doux);text-align:center;margin:14px 8px 26px;max-width:340px}
+.liens{width:100%;display:flex;flex-direction:column;gap:12px}
+a.l{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--brun);background:#fff;border:1.5px solid var(--ligne);border-radius:18px;padding:16px 18px;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s,border-color .18s;-webkit-tap-highlight-color:transparent}
+a.l:hover{border-color:var(--or);box-shadow:0 8px 24px rgba(59,42,26,.10)}
+a.l:active{transform:scale(.98)}
+.ico{flex:none;width:42px;height:42px;border-radius:12px;background:var(--teinte);display:grid;place-items:center;font-size:20px}
+.txt{flex:1;min-width:0}
+.t,.s,.badge{display:block}
+.t{font-weight:700;font-size:16px;line-height:1.25}
+.s{font-weight:500;font-size:13px;color:var(--doux);margin-top:3px;line-height:1.35}
+.fl{flex:none;color:var(--or);font-size:20px;font-weight:600}
+a.l.top{background:var(--brun);border-color:var(--brun);color:var(--creme);padding:18px}
+a.l.top .ico{background:rgba(255,251,245,.12)}
+a.l.top .s{color:#E8D9C2}
+a.l.top .fl{color:#F7BE5C}
+.badge{display:inline-block;font-weight:700;font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:#F7BE5C;margin-bottom:5px}
+a.l.off{opacity:.55;pointer-events:none;border-style:dashed}
+footer{margin-top:30px;font-size:12px;color:var(--doux);text-align:center;line-height:1.6}
+footer a{color:var(--doux)}
+@media (prefers-reduced-motion:reduce){a.l{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <img class="photo" src="arthur.jpg" alt="Arthur Milgram" width="112" height="112">
+  <h1>Arthur Milgram</h1>
+  <div class="role">Coach en souveraineté intérieure<br>&amp; intelligence émotionnelle</div>
+  <p class="promesse">Faire de tes émotions ta boussole, pour vivre une vie qui te ressemble.</p>
+
+  <nav class="liens">
+    <a class="l top" id="prochain" href="https://luma.com/cercles-arthur">
+      <span class="ico">🕯️</span>
+      <span class="txt"><span class="badge">Prochain cercle</span><span class="t" id="p-titre">Cercles en ligne</span><span class="s" id="p-date">Sur Zoom · 6 places</span></span>
+      <span class="fl">→</span>
+    </a>
+    <a class="l" href="https://luma.com/cercles-arthur">
+      <span class="ico">🗓️</span>
+      <span class="txt"><span class="t">Tous les cercles</span><span class="s">Souveraineté intérieure et Vision, deux dimanches par mois</span></span>
+      <span class="fl">→</span>
+    </a>
+    <a class="l" href="https://calendly.com/arthur_milgram" id="appel">
+      <span class="ico">🧭</span>
+      <span class="txt"><span class="t">Appel découverte</span><span class="s">Un échange offert pour faire le point sur ta situation</span></span>
+      <span class="fl">→</span>
+    </a>
+    <a class="l" href="https://chat.whatsapp.com/FAoB9HiClsSB9th5kcrghB" id="whatsapp">
+      <span class="ico">💬</span>
+      <span class="txt"><span class="t">Groupe WhatsApp</span><span class="s">Reçois les dates des prochains cercles</span></span>
+      <span class="fl">→</span>
+    </a>
+    <a class="l off" href="#EXERCICE" id="exercice">
+      <span class="ico">🪷</span>
+      <span class="txt"><span class="t">Exercice offert</span><span class="s">Bientôt disponible</span></span>
+      <span class="fl">→</span>
+    </a>
+  </nav>
+
+  <footer>Instagram : <a href="https://www.instagram.com/arthur.milgram/">@arthur.milgram</a></footer>
+</main>
+<script>
+// Prochain cercle : se met à jour tout seul selon la date du jour.
+// Ajouter les nouveaux cercles ici (fin = heure de fin, heure de Paris).
+const CERCLES = [
+  {fin:"2026-12-13T17:00:00+01:00", type:"Souveraineté intérieure", date:"Dimanche 13 décembre", url:"https://luma.com/05oy0b1i"},
+  {fin:"2026-12-27T17:00:00+01:00", type:"Vision", date:"Dimanche 27 décembre", url:"https://luma.com/4q13t9o6"},
+  {fin:"2027-01-10T17:00:00+01:00", type:"Souveraineté intérieure", date:"Dimanche 10 janvier", url:"https://luma.com/0sqclys6"},
+  {fin:"2027-01-24T17:00:00+01:00", type:"Vision", date:"Dimanche 24 janvier", url:"https://luma.com/hfrbarga"},
+  {fin:"2027-02-14T17:00:00+01:00", type:"Souveraineté intérieure", date:"Dimanche 14 février", url:"https://luma.com/9j0gj957"},
+  {fin:"2027-02-28T17:00:00+01:00", type:"Vision", date:"Dimanche 28 février", url:"https://luma.com/tcmeaynv"}
+];
+const now = new Date();
+const c = CERCLES.find(x => new Date(x.fin) > now);
+if (c) {
+  document.getElementById('prochain').href = c.url;
+  document.getElementById('p-titre').textContent = "Cercle de " + c.type.toLowerCase();
+  document.getElementById('p-date').textContent = c.date + " · 14h30 (Paris) · sur Zoom";
+}
+</script>
+</body>
+</html>
